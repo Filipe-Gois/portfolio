@@ -49,6 +49,11 @@ export type SkillName =
   | "Cypress"
   | "Kotlin"
   | "Google Cloud Platform"
+  | "Fastify"
+  | "Prisma"
+  | "SQLite"
+  | "PostgreSQL"
+  | "Node.JS"
   | "Firebase";
 
 export type offeredServiceTitle =

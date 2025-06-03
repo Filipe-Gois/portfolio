@@ -17,7 +17,7 @@ import {
   SiKotlin,
   SiGooglecloud,
   SiSupabase,
-  SiJetpackcompose
+  SiJetpackcompose, SiFastify, SiSqlite, SiPrisma
 } from "react-icons/si";
 import { DiMsqlServer } from "react-icons/di";
 import { VscAzure } from "react-icons/vsc";
@@ -25,10 +25,17 @@ import { VscAzureDevops } from "react-icons/vsc";
 import { TbBrandCSharp } from "react-icons/tb";
 import { SkillName } from "@/Types";
 import { JSX } from "react";
+import { BiLogoPostgresql } from "react-icons/bi";
+import { FaNodeJs } from "react-icons/fa";
 
 const iconSize = 40;
 
 const iconMap: Record<SkillName, JSX.Element> = {
+  "Node.JS": <FaNodeJs size={iconSize} />,
+  SQLite: <SiSqlite size={iconSize} />,
+  Prisma: <SiPrisma size={iconSize} />,
+  PostgreSQL: <BiLogoPostgresql size={iconSize} />,
+  Fastify: <SiFastify size={iconSize} />,
   Flutter: <TbBrandFlutter size={iconSize} />,
   "Jetpack Compose": <SiJetpackcompose size={iconSize} />,
   Kotlin: <SiKotlin size={iconSize} />,
