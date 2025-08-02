@@ -78,6 +78,7 @@ const Projects = () => {
     },
     {
       urlVideoApplication: "/Videos/Projects/CheckPoint/checkpoint.mp4",
+      urlRepository: "https://github.com/Filipe-Gois/checkpoint",
       urlDeploy: "",
       skills: [
         "Next.JS",
@@ -94,6 +95,7 @@ const Projects = () => {
         "Azure DevOps",
       ],
       image: {
+
         alt: "Logo do projeto CheckPoint.",
         src: "/Images/Projects/CheckPoint/checkpoint-logo.png",
       },
