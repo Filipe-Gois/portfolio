@@ -24,10 +24,9 @@ const WelcomeTopic = () => {
         >
           <ImageComponent
             isFloat
-            src={"/Images/Filipe2.jpeg"}
+            src={"/Images/competidor.jpg"}
             alt={"Imagem de Filipe Góis, dono do portfólio."}
-            width={150}
-            height={250}
+
           />
         </motion.div>
 
